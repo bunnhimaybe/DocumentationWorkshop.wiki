@@ -1,4 +1,3 @@
-- Home
 - Introduction
 - Auto-documentation
 - Commit Messages
