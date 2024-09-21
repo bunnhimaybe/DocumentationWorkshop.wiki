@@ -1,6 +1,5 @@
 Clone your wiki:
-Create a custom sidebar: 
-* _Sidebar.md
+Create a custom sidebar by creating a ***_Sidebar.md*** file.
 
 - Introduction
 - Auto-documentation
