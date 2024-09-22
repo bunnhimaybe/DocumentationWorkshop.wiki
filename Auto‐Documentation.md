@@ -13,3 +13,6 @@ A documentation generator tool that can translate plain text source files into v
 * allows for first and third party extensions
 
 ## Installation
+
+## Resources
+[Sphinx GitHub](https://github.com/sphinx-doc/sphinx/tree/master)
