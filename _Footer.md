@@ -1,1 +1,1 @@
-This documentation workshop was made for Software Engineering by Pod 8: Nhi Pham, Victoria Pham, Jenny Spicer.
+![image](https://github.com/user-attachments/assets/134fb6ee-3b34-4acf-a70c-106a4ec8414b)
