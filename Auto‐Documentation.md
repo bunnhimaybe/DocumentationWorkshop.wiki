@@ -14,16 +14,22 @@ A documentation generator tool that can translate plain text source files into v
 
 ## Installation
 ### How to Install Sphinx
-Python must be installed and the recommended download is Python 3+ but Python 2.7 is fine. Make sure the 'pip' and 'PATH' boxes during download installation is checked.
+Python must be installed. The recommended download is Python 3+ but Python 2.7 is fine. 
+In Windows, make sure the 'pip' and 'PATH' boxes during download installation is checked.
 
-To install Sphinx, run the following command based on the operating system (OS) used in your command or terminal line.
+To check if python downloaded correctly, run the following commands based on the operating system (OS) used in your command or terminal line.
+* Windows:
+    * ``$ py --version``
+* MacOS:
+    * ``$ python3``
 
-For Windows users:
-    ``$ pip install -U sphinx``
-For Linux users:
-    ``$ apt-get install python3-sphinx``
-For MacOS users:
-    ``$ brew install sphinx-doc``
+To install Sphinx, run the following commands:
+* Windows:
+    * ``$ pip install -U sphinx``
+* Linux:
+    * ``$ apt-get install python3-sphinx``
+* MacOS:
+    * ``$ brew install sphinx-doc``
 ### Environment Setup
 * Create a folder in a directory
     * Pathway: C Drive > Users > [YourFolder] > [CreateFolder]
@@ -41,8 +47,8 @@ For MacOS users:
 
     * config.py: includes imports, extensions, project information, 
     * index.rst: main root page of the documentation
-    * usage: second page of the documentation 
-    * customisation: third page of the documentation
+    * usage.rst: second page of the documentation 
+    * customisation.rst: third page of the documentation
 
 ## Resources
 [Sphinx GitHub](https://github.com/sphinx-doc/sphinx/tree/master)
