@@ -1,11 +1,11 @@
-https://pages.github.com/
+https://pages.github.com/  
 https://docs.github.com/en/pages 
 
 Github Pages allows you to host static websites from your repositories for free! 
 Every GitHub account can have one user site for free and unlimited pages for repository projects. 
 
 ## Instructions
-1. Create a repository named *<username>*.github.io (it must match exactly). 
+1. Create a repository named ***username*.github.io** (it must match exactly). 
 2. Clone the repository using...
 * GitHub Desktop
 * terminal: ``~ $ git clone https://github.com/username/username.github.io``
