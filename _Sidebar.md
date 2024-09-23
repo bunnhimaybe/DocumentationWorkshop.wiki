@@ -1,7 +1,7 @@
-Welcome to the Documentation Workshop wiki!
+Welcome to the Documentation Workshop Wiki!
 <div>
     <details>
-    <summary>Table of Contents</summary>
+    <summary><strong>Table of Contents</strong></summary>
     <ol>
         <li><a href="/bunnhimaybe/DocumentationWorkshop/wiki/home">Home</a></li>
         <li><a href="/bunnhimaybe/DocumentationWorkshop/wiki/commit-messages">Commit Messages</a></li>
