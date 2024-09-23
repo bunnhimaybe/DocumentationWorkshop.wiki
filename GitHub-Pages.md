@@ -1,7 +1,8 @@
 https://pages.github.com/
 https://docs.github.com/en/pages 
 
-Github Pages allows you to host static websites from your repositories for free! Every GitHub account can have one user site for free and unlimited pages for repository projects. 
+Github Pages allows you to host static websites from your repositories for free! 
+Every GitHub account can have one user site for free and unlimited pages for repository projects. 
 
 ## Instructions
 1. Create a repository named *<username>*.github.io (it must match exactly). 
