@@ -3,7 +3,7 @@
     <details>
     <summary><strong>Table of Contents</strong></summary>
     <ol>
-        <li><a href="/bunnhimaybe/DocumentationWorkshop/wiki/home">Home</a></li>
+        <li><a href="/bunnhimaybe/DocumentationWorkshop/wiki/introduction">Introduction</a></li>
         <li><a href="/bunnhimaybe/DocumentationWorkshop/wiki/commit-messages">Commit Messages</a></li>
         <li><a href="/bunnhimaybe/DocumentationWorkshop/wiki/readme-files">README Files</a></li>
         <li><a href="/bunnhimaybe/DocumentationWorkshop/wiki/GitHub">GitHub</a>
