@@ -12,7 +12,7 @@
                 <li><a href="/bunnhimaybe/DocumentationWorkshop/wiki/GitHub/github-Wikis">GitHub Wikis</a></li>
             </ul>
         </li>
-        <li><a href="/bunnhimaybe/DocumentationWorkshop/wiki/auto-documentation/">Auto-Documentation</a>
+        <li><a href="/bunnhimaybe/DocumentationWorkshop/wiki/Auto%E2%80%90Documentation">Auto-Documentation</a>
                 <ul>
                 <li><a href="/bunnhimaybe/DocumentationWorkshop/wiki/auto-documentation/sphinx">Sphinx</a></li>
                 <li><a href="/bunnhimaybe/DocumentationWorkshop/wiki/auto-documentation/overview">Overview</a></li>
