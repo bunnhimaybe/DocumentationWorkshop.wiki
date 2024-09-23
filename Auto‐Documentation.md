@@ -24,7 +24,7 @@ For Linux users:
     ``$ apt-get install python3-sphinx``
 For MacOS users:
     ``$ brew install sphinx-doc``
-### How to Set-Up Environment
+### Environment Setup
 * Create a folder in a directory
     * Pathway: C Drive > Users > [YourFolder] > [CreateFolder]
 * Open [CreateFolder]in Visual Code Studio
