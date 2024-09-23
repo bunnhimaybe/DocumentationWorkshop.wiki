@@ -6,9 +6,8 @@
         <li><a href="/bunnhimaybe/DocumentationWorkshop/wiki/introduction">Introduction</a></li>
         <li><a href="/bunnhimaybe/DocumentationWorkshop/wiki/commit-messages">Commit Messages</a></li>
         <li><a href="/bunnhimaybe/DocumentationWorkshop/wiki/readme-files">README Files</a></li>
-        <li><a href="/bunnhimaybe/DocumentationWorkshop/wiki/GitHub">GitHub</a>
+        <li><a href="/bunnhimaybe/DocumentationWorkshop/wiki/gitHub-resources/">GitHub Resources</a></li>
             <ul>
-                <li><a href="/bunnhimaybe/DocumentationWorkshop/wiki/GitHub/github-education">GitHub Education</a></li>
                 <li><a href="/bunnhimaybe/DocumentationWorkshop/wiki/GitHub/github-pages">GitHub Pages</a></li>
                 <li><a href="/bunnhimaybe/DocumentationWorkshop/wiki/GitHub/github-Wikis">GitHub Wikis</a></li>
             </ul>
