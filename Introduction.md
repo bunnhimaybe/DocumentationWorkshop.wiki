@@ -3,7 +3,7 @@ Welcome to the Documentation Workshop wiki!
 ## What is Documentation?
 
 
-## What types of documentation are there?
+## What Types of Documentation Are There?
 
 
-## Why is documentation important?
+## Why is Documentation Important?
