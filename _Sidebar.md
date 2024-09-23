@@ -1,4 +1,4 @@
-<h1 align="center">Welcome to the Documentation Workshop Wiki!</h1>
+<h2 align="center">Welcome to the Documentation Workshop Wiki!</h2>
 <div>
     <details>
     <summary><strong>Table of Contents</strong></summary>
