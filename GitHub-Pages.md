@@ -2,33 +2,30 @@ https://pages.github.com/
 https://docs.github.com/en/pages 
 
 Github Pages allows you to host static websites from your repositories for free! 
-Every GitHub account can have one user site for free and unlimited pages for repository projects. 
+Every GitHub account can have one user site and unlimited pages for repository projects. 
 
 ## Instructions
-1. Create a repository named ***username*.github.io** (it must match exactly). 
-2. Clone the repository using...
-* GitHub Desktop
-* terminal: ``~ $ git clone https://github.com/username/username.github.io``
-3. Create an index.html file and you're done!!! 
-~ $ cd username.github.io
-~ $ echo “Hello World” > index.html
-4. Publish! You can access your page at https://*<username>*.github.io
-~ $ git add –all
-~ $ git commit -m “initial commit”
-~ $ git push -u origin main
-* https://username.github.io is the default for all project sites (unless private – view “Pages” for domain)
+### To create a user page: 
+1. Create a repository named ***username*.github.io** *exactly*. 
+2. Clone the repository in a browser, using GitHub Desktop, or a terminal with the command:  
+``~ $ git clone https://github.com/username/username.github.io``
+3. Create an entry file (can be index.html or README.md) in the repository. Terminal commands:  
+``~ $ cd username.github.io``  
+``~ $ echo “Hello World” > index.html``
+4. Publish:  
+``~ $ git add –all``  
+``~ $ git commit -m “initial commit”``  
+``~ $ git push -u origin main``  
+
+You can access your page at https://***username*.github.io**. It will be the default for all public project sites (*username*.github.io**/repo**).  
+You can view the URL for private projects under "Pages" in the repository settings. 
 
 ## Custom domains
-– Create CNAME file containing the URL 
-https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages 
-
-* you can even use your own custom domain by creating a file named CNAME that includes the URL. 
-* you can also just make a README to edit the auto-generated webpage that GitHub makes for you. 
-* examples - square.github.io, developer.spotify.com, netflix.github.io
-* documentation - there's a lot you can do with your pages! 
-- README.md --> index.html 
-- redirects: **www.website.com** will redirect to **example.com**, and vice versa.
-- HTTPS Protocol
+https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages  
+Go to the repository settings and click on the **Pages** tab to use your own custom domain as your GitHub Page. Your page can be enforced using HTTPS.   
+You can also create a file in the host folder named **CNAME** that includes the URL.  
+**Example:** developer.spotify.com  
+**www.website.com** will redirect to **example.com**, and vice versa. 
 
 ## Customization
 - free HTML templates - ex: Kross https://themefisher.com/products/kross-bootstrap / https://html5up.net/
