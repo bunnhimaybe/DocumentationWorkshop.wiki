@@ -1,4 +1,4 @@
-# About README files!
+# ❔ About README files!
 
 Edit with any markup language (text-formatting system):
 https://github.com/github/markup
@@ -10,7 +10,7 @@ https://github.com/github/markup
 
 GitHub uses [GitHub Flavored Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax). See the link for all formatting!
 
-# README Components
+# 📃 README Components
 
 _A good README will have the following components!_
 
@@ -44,3 +44,6 @@ _A good README will have the following components!_
 * [Changelog]
 * [Acknowledgements]
 * [FAQs]
+
+# ⬇️ README Template
+Download a README template from us, [here](https://github.com/bunnhimaybe/DocumentationWorkshop/blob/master/samples/BLANK_README.md).
