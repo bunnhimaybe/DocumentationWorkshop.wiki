@@ -63,21 +63,23 @@ By default, GitHub Pages are deployed from the `gh-pages` branch and built using
 
 # Customization
 
-To use Jekyll, **install Jekyll and Git** and enable **GitHub Actions** in your Repository **Settings**. Jekyll also requires Ruby, RubyGems, and GNU's GCC and Make and install instructions can be found [here](https://jekyllrb.com/docs/installation/).
+To use Jekyll, **install Jekyll and Git** and enable **GitHub Actions** in your Repository **Settings**. Jekyll also requires Ruby, RubyGems, and GNU's GCC and Make. Install instructions for Jekyll can be found [here](https://jekyllrb.com/docs/installation/).  
 
-You can choose a Jekyll theme with a **_config.yml** file, which controls various aspects of your site. More details about Jekyll, creating websites and content with Jekyll, and adding Jekyll themes can be found [here](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll)  
-Other pages can be created using Markdown files with a YAML block at the beginning. The **_posts** directory will contain blog posts and the **_data** directory will contain data files. Use a **.nojekyll** file to exclude files that you don't want Jekyll to process, such as assets and build tools.
+You can choose a Jekyll theme with a **_config.yml** file, which controls various aspects of your site. More details about Jekyll, creating websites and content with Jekyll, and adding Jekyll themes can be found [here](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll).  
+Other pages can be created using Markdown files with a YAML block at the beginning. The **_posts** directory will contain blog posts and the **_data** directory will contain data files. Use a **.nojekyll** file to exclude files that you don't want Jekyll to process, such as image assets and build tools.
 
 Alternatively you can:
 * use supported themes listed [here](https://pages.github.com/themes/) by specifying it in a **_config.yml** file in the repository
-* use a template; **example:** [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy): https://chirpy.cotes.page, [Kross Bootstrap](https://themefisher.com/products/kross-bootstrap)
+* use a template  
+**Example (repository):** [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy): https://chirpy.cotes.page
+**Example (files):**  [Kross Bootstrap](https://themefisher.com/products/kross-bootstrap)
 
 
 ## Custom Domains
 
 To use a custom domain for your GitHub Pages site, go to the **Settings** in your repository and click on the "Pages" tab. Subdomains and apex domains are compatible and may be enforced by HTTPS. Note also that `www.website.com` will redirect to `example.com`, and vice versa. 
 
-Publishing from a bran   will automatically create a **CNAME** file. If you are instead using a GitHub Actions workflow, the **CNAME** file will have to be created manually. 
+Publishing from a branch will automatically create a **CNAME** file. If you are instead using a GitHub Actions workflow, the **CNAME** file will have to be created manually. 
 
 Details on setting up custom domains can be found [here](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages).
 
@@ -92,4 +94,4 @@ Details on setting up custom domains can be found [here](https://docs.github.com
 * content is kept up to date
 * use the ``gh-pages`` branch (default)
 
-**Examples:** [square.github.io](square.github.io), [developer.spotify.com](developer.spotify.com)
+**Examples:** [square.github.io](square.github.io); [developer.spotify.com](developer.spotify.com)
