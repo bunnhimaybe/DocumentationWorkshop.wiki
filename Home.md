@@ -28,10 +28,15 @@
 <div>
 
 ## What is Documentation?
-
-
-## What Types of Documentation Are There?
+Documentation is like a handbook containing details and instructions for a program. ​
 
 
 ## Why is Documentation Important?
 
+clarity, maintainability (good engineering practices & design principles), collaboration, debugging, compliance​
+
+
+## Types of Documentation
+* embedded code (comments)
+* files (readme - synopsis)
+* long-form (wiki, API/Docstrings)​
