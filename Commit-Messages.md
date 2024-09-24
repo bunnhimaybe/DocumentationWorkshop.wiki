@@ -2,8 +2,8 @@ When you want to contribute code, here is how to create commit messages...
 
 # In the terminal
 
-1. `git add <file>`
-2. `git commit -m <title> -m <message>` (last message not required)
+1. `~ $ git add <file>`
+2. `~ $ git commit -m <title> -m <message>` (last message not required)
 
 ### If emacs/Vim appears:
 
